@@ -2,5 +2,12 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>gr1m0h/.github:renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "Hold HashiCorp updates until release remediation is confirmed.",
+      "matchPackageNames": ["hashicorp/**", "registry.terraform.io/hashicorp/**"],
+      "enabled": false
+    }
   ]
 }
