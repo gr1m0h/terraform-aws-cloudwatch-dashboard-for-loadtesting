@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.2.3](https://github.com/gr1m0h/terraform-aws-cloudwatch-dashboard-for-loadtesting/compare/v0.2.2...v0.2.3) - 2026-12-07
+
+- chore: sync shared OSS settings by @gr1m0h in https://github.com/gr1m0h/terraform-aws-cloudwatch-dashboard-for-loadtesting/pull/19
+
 ## [v0.2.2](https://github.com/gr1m0h/terraform-aws-cloudwatch-dashboard-for-loadtesting/compare/v0.2.1...v0.2.2) - 2026-12-07
 
 - fix(deps): hold HashiCorp updates for the dashboard module by @gr1m0h in https://github.com/gr1m0h/terraform-aws-cloudwatch-dashboard-for-loadtesting/pull/17
