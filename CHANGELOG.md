@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.2.2](https://github.com/gr1m0h/terraform-aws-cloudwatch-dashboard-for-loadtesting/compare/v0.2.1...v0.2.2) - 2026-12-07
+
+- fix(deps): hold HashiCorp updates for the dashboard module by @gr1m0h in https://github.com/gr1m0h/terraform-aws-cloudwatch-dashboard-for-loadtesting/pull/17
+
 ## [v0.2.1](https://github.com/gr1m0h/terraform-aws-cloudwatch-dashboard-for-loadtesting/compare/v0.2.0...v0.2.1) - 2026-12-05
 
 - chore: sync baseline files from gr1m0h/.github by @gr1m0h-baseline[bot] in https://github.com/gr1m0h/terraform-aws-cloudwatch-dashboard-for-loadtesting/pull/4
