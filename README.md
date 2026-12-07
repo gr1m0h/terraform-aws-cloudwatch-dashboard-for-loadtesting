@@ -4,6 +4,12 @@ Terraform module to create a CloudWatch dashboard for load testing. Each service
 
 ## Usage
 
+During the [HashiCorp release hold](https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk),
+pin a previously verified AWS provider version in your calling root configuration,
+keep its checksums in the root `.terraform.lock.hcl`, and run
+`terraform init -lockfile=readonly`. Use a Terraform CLI version published before
+December 5, 2026 until HashiCorp confirms remediation.
+
 ```hcl
 module "load_test_dashboard" {
   source = "github.com/gr1m0h/terraform-aws-cloudwatch-dashboard-for-loadtesting"
